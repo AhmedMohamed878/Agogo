@@ -1,0 +1,1 @@
+module.exports={content:['./src/*.{js,jsx}'],theme:{extend:{colors:{brand:'#D7141A',hot:'var(--hot)',coal:'#141414',cream:'#FFFFFF',cheese:'#FFD400',paper:'var(--paper)',card:'var(--card)'}}}}
